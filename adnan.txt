@@ -1,0 +1,10 @@
+IN PYTHON WE LEARN DIFFERENT TYPES OF COLLECTIONS
+ PYTHONis a high-level, interpreted programming language known for its simple and readable syntax. It was created by Guido van Rossum and first released in 1991.
+
+Key Features
+Easy to learn and use
+Simple, readable syntax
+Free and open source
+Works on Windows, macOS, and Linux
+Supports object-oriented, procedural, and functional programming
+Has a large standard library and many third-party package
